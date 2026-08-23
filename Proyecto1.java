@@ -1,8 +1,8 @@
 //by Walter Reta / Desarrollo de software/2026
 class HolaMundo{
-    nombre = "Walter Reta";
+   String nombre = "Walter Reta";
 public static void main (String[]args){
-    System.out.println("Hola Mundo Walter Reta");
+    System.out.println("Hola Mundo "+ "mi nombre es: " + new HolaMundo().nombre);
 }
 
 }
